@@ -82,8 +82,8 @@ EventApp/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/EventApp.git
-cd EventApp
+git clone https://github.com/evlaaa/Event_App.git
+cd Event_App
 ```
 
 Install dependencies:
