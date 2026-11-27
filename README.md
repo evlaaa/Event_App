@@ -27,12 +27,13 @@ A mobile event management application developed using Flutter and Firebase. Even
 ## Application Screenshots
 
 | Login | Register | Events |
-|---|---|---|
-| ![](screenshots/Login.png) | ![](screenshots/Register.png) | ![](screenshots/Events.png) |
+|:---:|:---:|:---:|
+| <img src="screenshots/EventApp_screenshots/Login.png" width="220"/> | <img src="screenshots/EventApp_screenshots/Register.png" width="220"/> | <img src="screenshots/EventApp_screenshots/Events.png" width="220"/> |
 
 | Event Details | Profile | Management |
-|---|---|---|
-| ![](screenshots/Event-Detail.png) | ![](screenshots/Profil.png) | ![](screenshots/Management.png) |
+|:---:|:---:|:---:|
+| <img src="screenshots/EventApp_screenshots/Event-Detail.png" width="220"/> | <img src="screenshots/EventApp_screenshots/Profil.png" width="220"/> | <img src="screenshots/EventApp_screenshots/Management.png" width="220"/> |
+
 
 
 ## Technologies Used
