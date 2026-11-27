@@ -24,6 +24,17 @@ A mobile event management application developed using Flutter and Firebase. Even
 - View and manage event participation information
 - Dedicated event management panel
 
+## Application Screenshots
+
+| Login | Register | Events |
+|---|---|---|
+| ![](screenshots/Login.png) | ![](screenshots/Register.png) | ![](screenshots/Events.png) |
+
+| Event Details | Profile | Management |
+|---|---|---|
+| ![](screenshots/Event-Detail.png) | ![](screenshots/Profil.png) | ![](screenshots/Management.png) |
+
+
 ## Technologies Used
 
 | Technology | Purpose |
