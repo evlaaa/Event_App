@@ -130,5 +130,4 @@ Firebase service account credentials and local configuration files are excluded 
 
 ## Author
 
-Developed as a Computer Engineering project focusing on mobile application development, cloud database integration, and event management systems.,
-samples, guidance on mobile development, and a full API reference.
+Developed by [Evla](https://github.com/evlaaa) as a Computer Engineering project focusing on mobile application development, cloud database integration, and event management systems.
